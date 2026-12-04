@@ -301,6 +301,10 @@ body:has(.specimen-page) { background:#f8f3e9; }
 .specimen-copy .specimen-common-name { margin-top:.25rem; color:var(--slate); font-size:.95rem; }
 .specimen-copy .specimen-taxon { margin:.45rem 0 .78rem; color:var(--terra); font:italic 1.1rem/1.35 Georgia,serif; }
 .specimen-copy p { max-width:43ch; }
+.specimen-kitchen { max-width:43ch; margin:1.15rem 0 0; border-top:1px solid var(--specimen-rule); padding-top:.65rem; }
+.specimen-kitchen dt { font-weight:700; }
+.specimen-kitchen dd { margin:.1rem 0 .55rem; }
+.specimen-kitchen dd:last-child { margin-bottom:0; }
 .specimen-copy .specimen-source { margin-top:.72rem; color:var(--slate); font-size:.85rem; }
 .produce-study img { aspect-ratio:1.14; max-height:24rem; object-fit:contain; background:#fbf5eb; border:1px solid var(--specimen-rule); }
 .produce-study figcaption, .produce-photo figcaption { color:var(--slate); font-size:.81rem; line-height:1.35; }
