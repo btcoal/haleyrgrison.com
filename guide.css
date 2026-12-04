@@ -92,6 +92,12 @@ strong { color:var(--ink); }
 .beach-guide-hero figcaption, .beach-photo-strip figcaption, .day-trip-gallery figcaption, .dinner-strip figcaption {
   position:absolute; z-index:1; inset:auto .65rem .55rem; color:white; font-size:.9rem; line-height:1.25;
 }
+.beach-video-photo { display:block; height:100%; color:white; }
+.beach-video-photo:focus-visible { outline-offset:-4px; outline-color:white; }
+.beach-video-photo .beach-video-label { position:absolute; z-index:1; top:.55rem; right:.55rem; padding:.3rem .57rem; border-radius:.25rem; background:#29201de8; color:white; font-size:.85rem; font-weight:650; line-height:1.2; }
+.beach-video-photo:hover .beach-video-label, .beach-video-photo:focus-visible .beach-video-label { text-decoration:underline; }
+.beach-guide-hero:has(.beach-video-photo)::after, .beach-photo-strip figure:has(.beach-video-photo)::after,
+.beach-guide-hero:has(.beach-video-photo) figcaption, .beach-photo-strip figure:has(.beach-video-photo) figcaption { pointer-events:none; }
 .beach-return { margin-top:.9rem; }
 .day-trip-gallery { display:grid; grid-template:1fr 1fr / .8fr 1.2fr; gap:.6rem; margin-top:1rem; height:clamp(23rem, 50vw, 40rem); }
 .day-trip-gallery figure:first-child { grid-row:span 2; }
