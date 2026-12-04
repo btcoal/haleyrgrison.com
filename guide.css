@@ -184,7 +184,9 @@ main { flex:1; min-width:0; }
 .tabs svg, .guest-actions svg { width:1.25rem; height:1.25rem; flex:none; }
 .guest-footer { display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:.45rem 1.2rem; background:var(--ink); color:var(--paper); padding:1.4rem max(1rem, calc((100% - 73rem)/2)) calc(5.6rem + env(safe-area-inset-bottom)); }
 .guest-footer span { margin-right:auto; color:#ffd3ae; font-size:.9rem; }
-.portrait-stamp { display:block; flex:none; margin-inline-start:auto; width:2.75rem; height:2.75rem; border:1px solid #fff2dfb8; border-radius:.3rem; }
+.portrait-link { flex:none; margin-inline-start:auto; border-radius:.3rem; }
+.portrait-link:focus-visible { outline-color:var(--paper); }
+.portrait-stamp { display:block; width:2.75rem; height:2.75rem; border:1px solid #fff2dfb8; border-radius:.3rem; }
 
 .hero { display:grid; grid-template-columns:minmax(0, .95fr) minmax(0, 1.2fr); min-height:clamp(33rem, 47vw, 43.5rem); max-width:100rem; margin:auto; background:#a33725; color:var(--surface); }
 .hero-inner { align-self:center; padding:clamp(2rem,5.4vw,6rem); }
